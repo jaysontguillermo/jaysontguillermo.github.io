@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal portfolio of Jayson, IT instructor and developer.">
+  <title>Jayson | IT Instructor & Developer</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1120;--panel:#17243a;--ink:#edf4ff;--muted:#b6c5d8;--accent:#78d7c7}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    a{color:var(--accent)}.wrap{max-width:1050px;margin:auto;padding:0 24px}header{border-bottom:1px solid #29374f}nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;flex-wrap:wrap}nav a{margin-left:16px;text-decoration:none;color:var(--ink)}nav a:hover,.card a:hover{text-decoration:underline}
+    .brand{font-size:1.2rem;font-weight:800;letter-spacing:.04em}.hero{padding:90px 0 80px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.12;margin:12px 0 24px;max-width:850px}h2{font-size:2rem;margin:0 0 20px}h3{margin:0 0 10px}.lead{font-size:1.2rem;max-width:690px;color:var(--muted)}.btn{display:inline-block;background:var(--accent);color:#062329;padding:12px 22px;border-radius:10px;font-weight:750;text-decoration:none;margin:20px 12px 0 0}.btn.alt{background:transparent;border:1px solid #6b8496;color:var(--ink)}section{padding:45px 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:18px}.card{background:var(--panel);border:1px solid #2b405c;border-radius:16px;padding:24px}.card p{color:var(--muted)}.tags{display:flex;gap:10px;flex-wrap:wrap}.tag{border:1px solid #52667e;border-radius:30px;padding:7px 13px;color:var(--ink);font-size:.92rem}footer{border-top:1px solid #29374f;padding:26px 0;margin-top:60px;color:var(--muted)}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}@media(max-width:570px){nav a{margin:0 13px 0 0}.hero{padding:65px 0}.btn{margin-right:8px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main navigation"><span class="brand">JAYSON.</span><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+  <div class="wrap hero"><div class="eyebrow">Personal portfolio</div><h1>Hi, I'm Jayson.<br>I teach technology and build practical solutions.</h1><p class="lead">IT instructor and developer interested in web applications, databases, system integration, and turning complex ideas into usable tools.</p><a class="btn" href="#projects">Explore my work</a><a class="btn alt" href="#contact">Get in touch</a></div>
+  <section id="about"><div class="wrap"><h2>About me</h2><p class="lead">I combine teaching experience with hands-on software development. My interests include building applications, working with data, and creating accessible technical learning resources.</p><p class="muted">Update this section with your experience, location (optional), and the type of opportunities you're seeking.</p></div></section>
+  <section id="skills"><div class="wrap"><h2>Skills & technologies</h2><div class="tags"><span class="tag">PHP / CodeIgniter 4</span><span class="tag">MySQL / MariaDB</span><span class="tag">Python</span><span class="tag">React (learning)</span><span class="tag">HTML / CSS / JavaScript</span><span class="tag">MIT App Inventor</span><span class="tag">ESP32 / IoT</span></div></div></section>
+  <section id="projects"><div class="wrap"><h2>Selected project work</h2><p class="muted">Projects below describe work areas. Before publishing, update their status and add your own screenshots and working links.</p><div class="grid">
+    <article class="card"><h3>GIS Fire Inspection Compliance</h3><p>A web-based project for managing establishment information, inspection records, and map-based compliance monitoring.</p><span class="tag">PHP / CodeIgniter 4</span> <span class="tag">GIS</span></article>
+    <article class="card"><h3>Traffic Enforcement System Proposal</h3><p>A proposed integrated system featuring a mobile app, OCR, REST APIs, and inter-agency data coordination.</p><span class="tag">System design</span> <span class="tag">Mobile</span></article>
+    <article class="card"><h3>React Learning Projects</h3><p>Practice applications to build front-end skills. Replace this card with a completed project and repository link.</p><span class="tag">React</span> <span class="tag">JavaScript</span></article>
+  </div></div></section>
+  <section id="contact"><div class="wrap"><h2>Let's connect</h2><p class="lead">Interested in collaborating on software, teaching resources, or development projects?</p><p>Update these placeholders before publishing:</p><p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">My GitHub (replace link)</a> · <a href="mailto:your-email@example.com">Email me (replace address)</a></p></div></section>
+</main><footer><div class="wrap">© <span id="year">2026</span> Jayson. Personal portfolio.</div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body></html>
